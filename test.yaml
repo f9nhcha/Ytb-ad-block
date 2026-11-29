@@ -31,7 +31,7 @@ dns:
   direct-nameserver:
     - 'system'
   proxy-server-nameserver:
-    - tls://dns.google
+    - tls://one.one.one.one
   fallback:
     - tls://1.1.1.1
     - tls://8.8.8.8
