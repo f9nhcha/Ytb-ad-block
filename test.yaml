@@ -138,7 +138,7 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 180      
 rules:
-- "PROCESS-NAME,com.google.android.youtube.tv,proxy ytb"
+  - "PROCESS-NAME,com.google.android.youtube.tv, proxy ytb"
   #- PROCESS-NAME,chrome.exe,DIRECT
   - DOMAIN-KEYWORD,gavangtvttbdf,proxy test
   - DOMAIN,androidtvlauncherxfe-pa.googleapis.com,google tv
